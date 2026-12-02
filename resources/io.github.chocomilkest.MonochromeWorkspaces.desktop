@@ -1,0 +1,10 @@
+[Desktop Entry]
+Name=Monochrome Workspaces
+Type=Application
+Exec=cosmic-applet-monochrome-workspaces
+Icon=preferences-workspaces-symbolic
+Terminal=false
+NoDisplay=true
+Categories=Utility;COSMIC;
+X-CosmicApplet=true
+X-CosmicHoverPopup=Auto

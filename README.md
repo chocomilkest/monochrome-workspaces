@@ -1,6 +1,11 @@
 # monochrome-workspaces
 simple implementation of a cosmic applet for workspaces
-supports scrolling on the icon
+
+## usage
+- scroll to change workspaces
+- right click to open settings
+
+## build 
 
 ```sh
 just install

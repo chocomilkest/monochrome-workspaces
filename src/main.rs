@@ -130,7 +130,7 @@ impl Application for Applet {
             "Scroll delay",
             widget::row![
                 widget::slider(0..=500, delay, Message::UpdateScrollDelay).width(128),
-                widget::text(delay.to_string())
+                widget::text(delay.to_string()).width(24)
             ]
             .spacing(8)
             .align_y(iced::Alignment::Center),
